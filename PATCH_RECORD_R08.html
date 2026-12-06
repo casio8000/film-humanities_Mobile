@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>R08 patch record — fail-closed backup/restore entry points | frame-atlas-stage24-a</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="R08 patch record — fail-closed backup/restore entry points" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="FRAME ATLAS Stage24 ON diagnostic test" />
+<meta property="og:description" content="FRAME ATLAS Stage24 ON diagnostic test" />
+<link rel="canonical" href="https://casio8000.github.io/frame-atlas-stage24-a/PATCH_RECORD_R08.html" />
+<meta property="og:url" content="https://casio8000.github.io/frame-atlas-stage24-a/PATCH_RECORD_R08.html" />
+<meta property="og:site_name" content="frame-atlas-stage24-a" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta property="twitter:title" content="R08 patch record — fail-closed backup/restore entry points" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","description":"FRAME ATLAS Stage24 ON diagnostic test","headline":"R08 patch record — fail-closed backup/restore entry points","url":"https://casio8000.github.io/frame-atlas-stage24-a/PATCH_RECORD_R08.html"}</script>
+<!-- End Jekyll SEO tag -->
+
+    <link rel="stylesheet" href="/frame-atlas-stage24-a/assets/css/style.css?v=8e23024a8be08101a141c2a2f36044e2c1e40351">
+    <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
+
+<!-- Setup Google Analytics -->
+
+
+
+<!-- You can set your favicon here -->
+<!-- link rel="shortcut icon" type="image/x-icon" href="/frame-atlas-stage24-a/favicon.ico" -->
+
+<!-- end custom head snippets -->
+
+  </head>
+  <body>
+    <div class="container-lg px-3 my-5 markdown-body">
+      
+      <h1><a href="https://casio8000.github.io/frame-atlas-stage24-a/">frame-atlas-stage24-a</a></h1>
+      
+
+      <h1 id="r08-patch-record--fail-closed-backuprestore-entry-points">R08 patch record — fail-closed backup/restore entry points</h1>
+
+<ul>
+  <li>Parent: <code class="language-plaintext highlighter-rouge">v14.25-20261204-r07-admin-links-safeguard</code></li>
+  <li>Build: <code class="language-plaintext highlighter-rouge">v14.25-20261205-r08-image-asset-trust-complete</code></li>
+  <li>Cache key: <code class="language-plaintext highlighter-rouge">fa3-v14-25-20261205-r08-image-asset-trust-complete</code></li>
+</ul>
+
+<h2 id="code-changes">Code changes</h2>
+
+<ol>
+  <li>The main backup button calls only <code class="language-plaintext highlighter-rouge">window.exportBackup</code>; if the integrity-checked handler is unavailable, it aborts with a warning.</li>
+  <li>The More-menu backup button no longer falls back to the legacy <code class="language-plaintext highlighter-rouge">exportBackup()</code> function; it uses the same fail-closed behavior.</li>
+  <li>The photo-save recovery backup button checks for the safe export handler and aborts with a warning when it is unavailable. Its status text reports a download request, not a completed save.</li>
+  <li>The restore file input calls only <code class="language-plaintext highlighter-rouge">window.handleRestore</code>; if unavailable, it clears the selection and aborts without invoking the legacy restore.</li>
+  <li>The pre-update snapshot notice describes a download request and asks the user to verify it in the browser download list.</li>
+</ol>
+
+<h2 id="regression-checks">Regression checks</h2>
+
+<p><code class="language-plaintext highlighter-rouge">tests/r08-fail-closed-backup-handlers.test.cjs</code>: 6/6 PASS.</p>
+
+<p>The full candidate validator also re-ran the R06 recovery/restore tests (14/14), R07 report-link tests (2/2), shipped data integrity, cross-page build/cache identity, JavaScript/CSS syntax, and Service Worker path checks.</p>
+
+<h2 id="boundaries">Boundaries</h2>
+
+<ul>
+  <li>The legacy function definitions remain in source for history but are no longer invoked by the reviewed UI entry points.</li>
+  <li>No personal browser storage, user backup file, Place/Case/Reference ID, map coordinate, or image dataset was modified.</li>
+  <li>Windows Edge, physical iPhone Safari, live deployment, actual personal-data restore and remote image rendering remain untested.</li>
+</ul>
+
+<h2 id="r08-image-trust-follow-up-completion">R08 image-trust follow-up completion</h2>
+
+<ul>
+  <li>Build and cache identity: <code class="language-plaintext highlighter-rouge">v14.25-20261205-r08-image-asset-trust-complete</code> / <code class="language-plaintext highlighter-rouge">fa3-v14-25-20261205-r08-image-asset-trust-complete</code>.</li>
+  <li>Source-page URLs are sanitized, saved, restored in drafts, and retained in history. Asset and linked IDs are read-only and persisted from the image manifest.</li>
+  <li>Backup status uses explicit choices. Image bytes remain outside app storage and JSON backups; metadata or a user-managed external file cannot imply app-level archival.</li>
+  <li>SHA-256 calculation clears prior hashes, caps input at 25 MiB, and reports unavailable or failed hashing separately from metadata extraction.</li>
+</ul>
+
+<h2 id="r12-patch-record--2026-12-06">R12 patch record · 2026-12-06</h2>
+
+<p><strong>Build:</strong> <code class="language-plaintext highlighter-rouge">v14.28-20261206-r12-home-image-stability</code></p>
+
+<p><strong>Changed files:</strong> <code class="language-plaintext highlighter-rouge">index.html</code>, <code class="language-plaintext highlighter-rouge">shoot-case-library.html</code>, <code class="language-plaintext highlighter-rouge">editorial-reference-gallery.html</code>, <code class="language-plaintext highlighter-rouge">sw.js</code>, <code class="language-plaintext highlighter-rouge">manifest.webmanifest</code>, <code class="language-plaintext highlighter-rouge">DEPLOYMENT_BUILD.json</code>, image repair ledger <code class="language-plaintext highlighter-rouge">assets/place-image-stability-r12.js</code>, the case/reference rendering modules, and the R12 regression test.</p>
+
+<p><strong>UI:</strong> preserve the creator credit in the intro (including mobile), keep one start CTA, select a random home hero on first entry, rename the recent section to “새로 추가한 장소”, and place four equal action cards above the explanation panel and four equal metrics.</p>
+
+<p><strong>Images:</strong> targeted corrections only for the reported Place IDs; preserve unrelated covers and case assets. Common Ground’s VisitKorea URL is rejected, and its Seoul City Tourism source is used. Janglim Port uses Saha District’s official image. LAYER family labels are canonicalized while legacy names remain searchable. Case venue references and actual-shoot photos/video previews remain separate.</p>
+
+<p><strong>Personal-state safety:</strong> only exact stale URLs in named records are migrated. Other images, notes, IDs, favorites and project data are not rewritten.</p>
+
+<p><strong>Verification:</strong> 58/58 automated tests; 637 places, 92 shoot cases and 179 location references; 637/637 designated photo URLs with 0 unassigned at source level; six protected core files byte-identical to the uploaded R08 archive. External image rendering and PC/iPhone browser behavior remain unverified; not published.</p>
+
+
+      
+      <div class="footer border-top border-gray-light mt-5 pt-3 text-right text-gray">
+        This site is open source. <a href="https://github.com/casio8000/frame-atlas-stage24-a/edit/main/PATCH_RECORD_R08.md">Improve this page</a>.
+      </div>
+      
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.1.0/anchor.min.js" integrity="sha256-lZaRhKri35AyJSypXXs4o6OPFTbTmUoltBbDCbdzegg=" crossorigin="anonymous"></script>
+    <script>anchors.add();</script>
+  </body>
+</html>

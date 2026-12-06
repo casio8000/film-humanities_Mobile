@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>FRAME ATLAS v14.25 — 장소 이미지·전국 지도 수정 보고서 | frame-atlas-stage24-a</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="FRAME ATLAS v14.25 — 장소 이미지·전국 지도 수정 보고서" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="FRAME ATLAS Stage24 ON diagnostic test" />
+<meta property="og:description" content="FRAME ATLAS Stage24 ON diagnostic test" />
+<link rel="canonical" href="https://casio8000.github.io/frame-atlas-stage24-a/REPAIR_SCOPE_REPORT_20261203.html" />
+<meta property="og:url" content="https://casio8000.github.io/frame-atlas-stage24-a/REPAIR_SCOPE_REPORT_20261203.html" />
+<meta property="og:site_name" content="frame-atlas-stage24-a" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta property="twitter:title" content="FRAME ATLAS v14.25 — 장소 이미지·전국 지도 수정 보고서" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","description":"FRAME ATLAS Stage24 ON diagnostic test","headline":"FRAME ATLAS v14.25 — 장소 이미지·전국 지도 수정 보고서","url":"https://casio8000.github.io/frame-atlas-stage24-a/REPAIR_SCOPE_REPORT_20261203.html"}</script>
+<!-- End Jekyll SEO tag -->
+
+    <link rel="stylesheet" href="/frame-atlas-stage24-a/assets/css/style.css?v=8e23024a8be08101a141c2a2f36044e2c1e40351">
+    <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
+
+<!-- Setup Google Analytics -->
+
+
+
+<!-- You can set your favicon here -->
+<!-- link rel="shortcut icon" type="image/x-icon" href="/frame-atlas-stage24-a/favicon.ico" -->
+
+<!-- end custom head snippets -->
+
+  </head>
+  <body>
+    <div class="container-lg px-3 my-5 markdown-body">
+      
+      <h1><a href="https://casio8000.github.io/frame-atlas-stage24-a/">frame-atlas-stage24-a</a></h1>
+      
+
+      <h1 id="frame-atlas-v1425--장소-이미지전국-지도-수정-보고서">FRAME ATLAS v14.25 — 장소 이미지·전국 지도 수정 보고서</h1>
+
+<ul>
+  <li>작업일: 2026-12-03</li>
+  <li>기준본: <code class="language-plaintext highlighter-rouge">FRAME_ATLAS_GITHUB_REPLACEMENT_APP_COMPLETENESS_DEV_20261201_FINAL_SUBMISSION_20261203.zip</code></li>
+  <li>게시 패키지 빌드: <code class="language-plaintext highlighter-rouge">v14.25-20261203-targeted-images-jeju-r01</code></li>
+  <li>상태: 게시용 패키지 준비 · GitHub 미게시</li>
+</ul>
+
+<h2 id="1-수정-범위">1. 수정 범위</h2>
+
+<p>이번 수정은 사용자가 지정한 장소 이미지 및 전국 지도 문제만 대상으로 한다. 실제촬영사례 데이터·페이지는 수정하지 않았다.</p>
+
+<h3 id="장소-대표사진-미표시--5곳">장소 대표사진 미표시 — 5곳</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>장소</th>
+      <th>Place ID</th>
+      <th>연결한 이미지 출처</th>
+      <th>비고</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>람스튜디오 (RAM STUDIO)</td>
+      <td><code class="language-plaintext highlighter-rouge">fa3-new-269</code></td>
+      <td>RAM STUDIO 공식 사이트</td>
+      <td>기존 photoHold 표시로 대표사진이 숨겨지던 항목을 노출 가능한 후보 상태로 변경</td>
+    </tr>
+    <tr>
+      <td>국립태권도원</td>
+      <td><code class="language-plaintext highlighter-rouge">fa3-v1369-in-003</code></td>
+      <td>파이낸셜뉴스 이미지</td>
+      <td>국립태권도원 외부 전경 후보</td>
+    </tr>
+    <tr>
+      <td>물의 정원</td>
+      <td><code class="language-plaintext highlighter-rouge">fa3-new-223</code></td>
+      <td>트리플 여행 콘텐츠 이미지</td>
+      <td>기존 남양주시 이미지 대신 새 직접 이미지 후보 지정</td>
+    </tr>
+    <tr>
+      <td>해동문화예술촌</td>
+      <td><code class="language-plaintext highlighter-rouge">fa3-183</code></td>
+      <td>해동문화예술촌 방문 기록 이미지</td>
+      <td>해동주조장 표기가 보이는 장소 이미지 후보</td>
+    </tr>
+    <tr>
+      <td>안동 만휴정·외나무다리</td>
+      <td><code class="language-plaintext highlighter-rouge">fa3-078</code></td>
+      <td>지역문화 콘텐츠</td>
+      <td>외나무다리와 계곡이 보이는 이미지 후보</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="장소-참고목록-이미지-미표시--5개-행">장소 참고목록 이미지 미표시 — 5개 행</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>장소</th>
+      <th>Reference ID</th>
+      <th>처리</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>짱오락실 구리돌다리점</td>
+      <td><code class="language-plaintext highlighter-rouge">R03-KTO-22-a3795d</code></td>
+      <td>Musecat 이미지 연결 및 대체 URL 후보 추가</td>
+    </tr>
+    <tr>
+      <td>안성목장</td>
+      <td><code class="language-plaintext highlighter-rouge">R03-KTO--32933d</code></td>
+      <td>Daum 기사 이미지로 교체, 기존 주소 사진은 보조 후보로 유지</td>
+    </tr>
+    <tr>
+      <td>서대문형무소역사관</td>
+      <td><code class="language-plaintext highlighter-rouge">P-EXT-20261104-SEODAEMUN</code></td>
+      <td>서울시 미디어허브 이미지로 교체. 한국관광공사 이미지 URL은 사용하지 않음</td>
+    </tr>
+    <tr>
+      <td>람스튜디오 (RAM STUDIO)</td>
+      <td><code class="language-plaintext highlighter-rouge">R-PL-028</code></td>
+      <td>RAM STUDIO 공식 이미지 연결</td>
+    </tr>
+    <tr>
+      <td>남양주 강변 야외 부지 (사유지 잔디 로케이션)</td>
+      <td><code class="language-plaintext highlighter-rouge">CAND-20261030-029</code></td>
+      <td>남양주 강변의 분위기 참고 이미지로 교체. 정확한 사유지 현장 사진이 아님을 캡션에 명시</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="잘못된-이미지-교체--4개-행">잘못된 이미지 교체 — 4개 행</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>장소</th>
+      <th>Reference ID</th>
+      <th>처리</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>LAYER STUDIOS Layer 26</td>
+      <td><code class="language-plaintext highlighter-rouge">R03-V05-LAYER26</code></td>
+      <td>운영사 Layer 26 직접 이미지 주소로 교체</td>
+    </tr>
+    <tr>
+      <td>LAYER STUDIOS Layer 41</td>
+      <td><code class="language-plaintext highlighter-rouge">R03-V05-LAYER41</code></td>
+      <td>운영사 Layer 41 직접 이미지 주소로 교체</td>
+    </tr>
+    <tr>
+      <td>서로빛 스튜디오 / 대형공장 빈티지 인더스트리얼 창고</td>
+      <td><code class="language-plaintext highlighter-rouge">CAND-20261030-011</code></td>
+      <td>서로빛 운영자 게시물의 공간 사진으로 교체. 현재 연결 이미지는 200×200 썸네일이라 식별용 참고 해상도임을 기록</td>
+    </tr>
+    <tr>
+      <td>레반타 스튜디오 (LEVANTA STUDIO)</td>
+      <td><code class="language-plaintext highlighter-rouge">CAND-20261030-033</code></td>
+      <td>LEVANTA STUDIO 게시물 이미지로 교체</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>RAM STUDIO는 대표사진과 참고목록 양쪽에 포함되므로 고유 참고목록 변경은 9행이다.</p>
+
+<h2 id="2-렌더링-경로-수정">2. 렌더링 경로 수정</h2>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">assets/shoot-location-reference-library.js</code>에서 짱오락실, RAM STUDIO, 남양주 강변의 이미지 미표시를 강제하던 <code class="language-plaintext highlighter-rouge">QA7_MISSING_PRIMARY</code> 예외를 제거했다.</li>
+  <li>기존 장소 참고목록의 첫 사진이 우선 표시되고 같은 종류의 보조 이미지가 이미지 오류 시 대체 URL로 제공될 수 있도록 <code class="language-plaintext highlighter-rouge">referenceImageAssets</code>를 갱신했다.</li>
+  <li>대표사진 5곳은 장소 데이터와 <code class="language-plaintext highlighter-rouge">assets/image-library.js</code> 양쪽을 일치시켰다.</li>
+  <li>전국 지도에서는 Leaflet과 Kakao 어댑터 모두 현재 표시 중인 핀의 실제 좌표 범위에 맞춰 <code class="language-plaintext highlighter-rouge">fitBounds</code>하도록 바꿨다. 표시 핀이 없거나 일부 레이어가 숨겨져 좌표가 충분하지 않으면 검증된 전국 카탈로그 좌표를 대체 범위로 사용한다.</li>
+</ul>
+
+<h2 id="3-보존-확인">3. 보존 확인</h2>
+
+<ul>
+  <li>장소 마스터: 637개 / Place ID 637개 유지</li>
+  <li>장소 참고목록: 179개 / Reference ID 전체 유지</li>
+  <li>실제촬영사례: 92개 유지, <code class="language-plaintext highlighter-rouge">assets/actual-shoot-cases.js</code> 원본과 수정본 SHA-256 동일</li>
+  <li>장소 좌표: <code class="language-plaintext highlighter-rouge">places-200.js</code>, <code class="language-plaintext highlighter-rouge">places-additions.js</code>의 좌표 필드 변경 없음</li>
+  <li>지도 좌표 파일 4종 SHA-256 동일</li>
+  <li>GitHub, 사용자 PC, 운영 배포는 변경하지 않음</li>
+</ul>
+
+<h2 id="4-이미지-검증-한계-및-권리">4. 이미지 검증 한계 및 권리</h2>
+
+<p>이미지 출처 페이지와 웹 이미지 미리보기를 확인해 장소를 대조했다. 국립태권도원·물의 정원·해동문화예술촌·만휴정, 짱오락실·안성목장·남양주 강변·Layer 26·Layer 41·서로빛·레반타·서대문형무소의 직접 이미지 URL은 웹 조회 도구에서 이미지 미리보기를 열어 확인했다. RAM STUDIO 이미지 주소는 웹 조회 도구에서 열리지 않아 출처 페이지의 이미지 설명만 확인했다. 다만 이 도구의 이미지 미리보기는 사용자 Edge 앱과 동일한 테스트가 아니며, MIME/바이트 검증과 사용자 Edge/iPhone의 앱 내 렌더링은 실행하지 못했다. 따라서 새 연결은 <strong>출처·장소 대조를 마친 이미지 후보</strong>이며 앱 표시 성공으로 확정하지 않는다. 코드에는 이를 <code class="language-plaintext highlighter-rouge">DIRECT_HTTP_NOT_TESTED</code> 및 <code class="language-plaintext highlighter-rouge">APP_RENDER_NOT_TESTED</code>로 기록했다.</p>
+
+<p>사진 출처 연결은 재배포·상업 이용 권리를 부여하지 않는다. 모든 신규 연결의 이미지 재사용 권리는 미확인 상태로 남겼다. 남양주 강변은 실제 사유지와 동일한 곳이라고 표시하지 않으며 분위기 참고 이미지로 분류했다. 실제촬영사례 이미지는 이번 작업에서 추가하거나 변경하지 않았다.</p>
+
+<p>한국관광공사(VisitKorea) 직접 이미지 URL은 이번 수정 대상의 대표사진 또는 장소 참고 이미지로 사용하지 않았다. 서대문형무소 이미지에는 서울시 미디어허브를 사용했으며 한국관광공사 이미지 호스트를 사용하지 않는다.</p>
+
+<h2 id="5-검증-상태">5. 검증 상태</h2>
+
+<ul>
+  <li>데이터 스키마 및 JSON 파싱: 통과</li>
+  <li>JavaScript 구문 검사: 코드 패키징 전 실행</li>
+  <li>ID·레코드 개수·사례 파일·좌표 파일 보존 검사: 통과</li>
+  <li>ZIP 압축 무결성 검사: 패키지 생성 후 실행</li>
+  <li>원격 이미지 직접 HTTP 검사: 미실시</li>
+  <li>Edge/iPhone 실제 앱 표시 시험: 미실시</li>
+  <li>GitHub Pages 게시 시험: 미실시</li>
+</ul>
+
+<p>이 ZIP은 GitHub에 업로드하기 전 사용자 확인을 위한 게시 후보 파일이다.</p>
+
+
+      
+      <div class="footer border-top border-gray-light mt-5 pt-3 text-right text-gray">
+        This site is open source. <a href="https://github.com/casio8000/frame-atlas-stage24-a/edit/main/REPAIR_SCOPE_REPORT_20261203.md">Improve this page</a>.
+      </div>
+      
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.1.0/anchor.min.js" integrity="sha256-lZaRhKri35AyJSypXXs4o6OPFTbTmUoltBbDCbdzegg=" crossorigin="anonymous"></script>
+    <script>anchors.add();</script>
+  </body>
+</html>

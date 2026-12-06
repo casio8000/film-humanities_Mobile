@@ -1,0 +1,41 @@
+{
+  "schema": "FRAME_ATLAS_R15_ASSET_REFRESH_RECEIPT_V1",
+  "appliedAt": "2026-12-06T12:24:49.010Z",
+  "target": "/mnt/data/fa_a_latest",
+  "fromBuild": "v14.32-20261206-r15-p1-detail-only-video-thumbnails",
+  "toBuild": "v14.33-20261206-r15-editorial-shoot-asset-refresh",
+  "cacheKey": "fa3-v14-33-20261206-r15-editorial-shoot-asset-refresh",
+  "backupDirectory": "R15_ASSET_REFRESH_BACKUP_20261206",
+  "beforeSha256": {
+    "assets/editorial-reference-master.json": "9b8724a087330043915abc001a42d0a0467cabef334b31f96314d45b3a95ec83",
+    "assets/editorial-reference-library.js": "02b4c9691c1a9ee2dc4c326b63aa9bd0945f38b8a893480a2976a70e9931c80d",
+    "assets/actual-shoot-cases.js": "05365cb99fb882e7cb1045fe9ce1deb73e5672cd7ef5eabc4978ff021fba80be",
+    "assets/shoot-location-references.js": "4939b55dda392eb592d12eca9e3b091fb175e85292daca748922585f4108bbfd",
+    "assets/shoot-location-references.json": "21e486848d4becbebe02c1c7e530ac4189d2599a59ff439527cbe4643e45ae6c",
+    "sw.js": "a8467acf0321a090b5592c558f5a7ee3121820bc07172e84b06d204e3a9b487f",
+    "DEPLOYMENT_BUILD.json": "07086016384ed2b1357e431a2ccdb22454ddaa8cc6ea763e1ac1f67cff800da0"
+  },
+  "afterSha256": {
+    "assets/editorial-reference-master.json": "01a317542feead2d6f9f633ff2ed229c2b78c9b3ce513dd7e472786d480f414e",
+    "assets/editorial-reference-library.js": "22f600b212709b16e5be89f35351da109ded7659484a78348c8d48d21ba561b2",
+    "assets/actual-shoot-cases.js": "b5426f52aea08b147d638f3ccf6fe22242fab7a4383080bbeaa2aaa935bd85af",
+    "assets/shoot-location-references.js": "3b816c896d9db78945f69c0753821bbb00ef5751553196ef048a649997e11a99",
+    "assets/shoot-location-references.json": "3b17a773c47b674ac5fcedcfcebab7fbd3f3bdbc50c372ea486055730564f20c",
+    "sw.js": "3896319a9078a202f196b851f2d9ae28d33d0ea7bea62a3f75fcb82e90f55e7b",
+    "DEPLOYMENT_BUILD.json": "4ca7f01f74724e5ea85216d080830c6d1b8d85d22694ad660b7aab0498a6d10d"
+  },
+  "backupCreated": true,
+  "editorialRecordsModified": [
+    "juco-greenhouse-71-cut",
+    "fashionotography-vogue-global-seoul-cho-giseok-v1343",
+    "frame-atlas-v1330-r-ed-008"
+  ],
+  "newVideoThumbnailAssets": [
+    "ASSET-R15-NCT127-NEOSEOUL-OFFICIAL-VIDEO-THUMB",
+    "ASSET-R15-NCT127-REGULAR-GROUP-DANCE-OFFICIAL-VIDEO-THUMB"
+  ],
+  "existingJayuRoPlaceAssetIdPreserved": "ASSET-CHROME-KTO-JAYURO-PLACE-001",
+  "userPersonalDataReadOrChanged": false,
+  "localImageBinariesAdded": 0,
+  "githubCommitOrDeployment": false
+}

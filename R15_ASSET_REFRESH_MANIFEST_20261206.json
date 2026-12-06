@@ -1,0 +1,115 @@
+{
+  "schema": "FRAME_ATLAS_R15_ASSET_REFRESH_V1",
+  "generatedAt": "2026-12-06T12:24:49.007Z",
+  "fromBuild": "v14.32-20261206-r15-p1-detail-only-video-thumbnails",
+  "toBuild": "v14.33-20261206-r15-editorial-shoot-asset-refresh",
+  "cacheKey": "fa3-v14-33-20261206-r15-editorial-shoot-asset-refresh",
+  "editorialUniqueRecords": 12,
+  "editorialRowsModified": 3,
+  "editorialUpdates": [
+    {
+      "id": "juco-greenhouse-71-cut",
+      "change": "wrong GUID b66e corrected to verified be66 URL",
+      "primary": "https://www.jucophoto.com/getmedia/11cd1f35-cf42-469e-be66-e97e726287d9/71_CUT_Greenhouse.jpg?ext=.jpg&height=1506&width=1200"
+    },
+    {
+      "id": "fashionotography-vogue-global-seoul-cho-giseok-v1343",
+      "change": "alternate image -21.webp promoted; existing -26.webp retained as fallback",
+      "primary": "https://www.fashionotography.com/wp-content/uploads/2023/03/Seoul-by-Cho-Giseok-for-Vogue-Global-March-2023-21.webp"
+    },
+    {
+      "id": "frame-atlas-v1330-r-ed-008",
+      "change": "ETRO press-release image added as primary; Rain WEBP/JPG kept as fallbacks",
+      "primary": "https://prcdn.freetls.fastly.net/release_image/2728/164/2728-164-6f57cd1b25c5d420da1a859bb23219b0-1920x1080.jpg?auto=webp&fit=bounds&format=jpeg&height=1260&width=2400"
+    }
+  ],
+  "editorialReviewOnly": [
+    {
+      "id": "d-repubblica-no-trespassing-2026",
+      "status": "existing primary and five image URLs retained; direct image preview available"
+    },
+    {
+      "id": "vogue-scandinavia-location-roundup-2024",
+      "status": "watermarked primary retained; possible unwatermarked candidate not promoted because direct image endpoint was not fetched"
+    },
+    {
+      "id": "mango-likes-you-sculptural-concrete-terrace-v1344",
+      "status": "existing hero retained; image preview matches concrete terrace; source page is Mango likes you Club loyalty page"
+    }
+  ],
+  "editorialRetainedWithoutUrlChange": [
+    "juco-cut-greenhouse-editorial",
+    "d-repubblica-no-trespassing-2026",
+    "vogue-mexico-bronx-community-college-2022",
+    "vivienne-westwood-fw2425-margate-caves",
+    "nadine-ijewere-senegal-fishing-boat-editorial",
+    "mirrou-summer25-windfarm-campaign",
+    "mango-likes-you-sculptural-concrete-terrace-v1344",
+    "elisabetta-franchi-fw26-red-tailoring-v1369"
+  ],
+  "cases": {
+    "rollingCaseId": "r03-kto-11",
+    "jayuroCaseId": "chrome-r01-kto-jayu-ro-nct127-regular",
+    "preservedPlaceImageAssetId": "ASSET-CHROME-KTO-JAYURO-PLACE-001",
+    "rollingPlaceImageAssetId": "ASSET-r03-kto-11",
+    "videoThumbnailAssetsAdded": [
+      "ASSET-R15-NCT127-NEOSEOUL-OFFICIAL-VIDEO-THUMB",
+      "ASSET-R15-NCT127-REGULAR-GROUP-DANCE-OFFICIAL-VIDEO-THUMB"
+    ]
+  },
+  "invariants": {
+    "editorialIdsPreserved": true,
+    "shootCaseIdsPreserved": true,
+    "shootingLocationReferenceIdsPreserved": true,
+    "actualShootImageRolesChanged": false,
+    "placeReferenceAssetIdsDeletedOrRenumbered": false,
+    "userPersonalDataReadOrChanged": false,
+    "localImageBinariesAdded": 0,
+    "imagesDownloadedOrRehosted": false,
+    "githubCommitOrDeployment": false,
+    "browserRenderVerified": false,
+    "windowsEdgeOrIphoneTested": false,
+    "reuseRightsGranted": false
+  },
+  "storageFinding": "Inspected retained application ZIPs contained only six UI icon/favicons and no binary files for the listed editorial or NCT 127 images. No per-image G6 FRAME_ATLAS_IMAGE_ORIGINAL_<assetKey>.json export was present in the accessible files. This patch updates remote image references and VIDEO_THUMBNAIL metadata only; it does not recreate local original image bytes.",
+  "verificationLimit": "Direct image-search previews and source-page metadata are not HTTP status codes, browser naturalWidth measurements, or in-app rendering tests. Images remain remote external URLs and rights remain unconfirmed.",
+  "fileSha256After": {
+    "assets/editorial-reference-master.json": "01a317542feead2d6f9f633ff2ed229c2b78c9b3ce513dd7e472786d480f414e",
+    "assets/editorial-reference-library.js": "22f600b212709b16e5be89f35351da109ded7659484a78348c8d48d21ba561b2",
+    "assets/actual-shoot-cases.js": "b5426f52aea08b147d638f3ccf6fe22242fab7a4383080bbeaa2aaa935bd85af",
+    "assets/shoot-location-references.js": "3b816c896d9db78945f69c0753821bbb00ef5751553196ef048a649997e11a99",
+    "assets/shoot-location-references.json": "3b17a773c47b674ac5fcedcfcebab7fbd3f3bdbc50c372ea486055730564f20c",
+    "sw.js": "3896319a9078a202f196b851f2d9ae28d33d0ea7bea62a3f75fcb82e90f55e7b",
+    "DEPLOYMENT_BUILD.json": "4629bb19f8121da41b08b24f2eeec18e73ac1e3aadb1af9e7195867fd7739f7e"
+  },
+  "sourceLineage": {
+    "repository": "casio8000/frame-atlas-stage24-a",
+    "branch": "main",
+    "commit": "8e23024a8be08101a141c2a2f36044e2c1e40351",
+    "pagesWorkflowRunId": 47641443520,
+    "pagesArtifactId": 15984560674,
+    "pagesArtifactSha256": "fa7c0d5c4d5857a8198c1544f42df6110c5069c8294d433022b376980e4b219d"
+  },
+  "finalBuildIdentityFiles": {
+    "index.html": "v14.33-20261206-r15-editorial-shoot-asset-refresh",
+    "shoot-case-library.html": "v14.33-20261206-r15-editorial-shoot-asset-refresh",
+    "editorial-reference-gallery.html": "v14.33-20261206-r15-editorial-shoot-asset-refresh",
+    "DEPLOYMENT_BUILD.json": "v14.33-20261206-r15-editorial-shoot-asset-refresh",
+    "sw.js": "fa3-v14-33-20261206-r15-editorial-shoot-asset-refresh"
+  },
+  "finalQA": {
+    "regressionSuites": {
+      "R15 recovery compatibility": "16/16 PASS",
+      "R15 P1 detail-only thumbnails": "4/4 PASS",
+      "R15 asset refresh": "12/12 PASS"
+    },
+    "externalJavaScriptSyntax": "57/57 PASS",
+    "inlineJavaScriptSyntax": "28/28 PASS",
+    "primaryHtmlRelativeResources": "ALL PRESENT",
+    "placeIdsCaseIdsReferenceIds": "PRESERVED",
+    "windowsEdge": "NOT TESTED",
+    "iphoneSafari": "NOT TESTED",
+    "liveExternalImageNaturalWidth": "NOT VERIFIED",
+    "publicDeployment": "NOT PERFORMED"
+  }
+}
