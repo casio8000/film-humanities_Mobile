@@ -1,0 +1,130 @@
+{
+  "schema": "FRAME_ATLAS_R15_ASSET_REFRESH_PRECHECK_V1",
+  "date": "2026-12-06",
+  "status": "SUPERSEDED_BY_APPLIED_V14_33_CANDIDATE",
+  "targetBuild": "v14.32-20261206-r15-p1-detail-only-video-thumbnails",
+  "candidateBuild": "v14.33-20261206-r15-editorial-shoot-asset-refresh",
+  "editorial": {
+    "uniqueRecords": 12,
+    "userListEntries": 13,
+    "duplicateUserMention": "ETRO Flux SS26 Campaign feature is treated as one existing record; no duplicate created.",
+    "changed": [
+      {
+        "id": "juco-greenhouse-71-cut",
+        "action": "CORRECT_IMAGE_URL_GUID",
+        "oldUrl": "https://www.jucophoto.com/getmedia/11cd1f35-cf42-469e-b66e-e97e726287d9/71_CUT_Greenhouse.jpg?ext=.jpg&height=1506&width=1200",
+        "newUrl": "https://www.jucophoto.com/getmedia/11cd1f35-cf42-469e-be66-e97e726287d9/71_CUT_Greenhouse.jpg?ext=.jpg&height=1506&width=1200",
+        "sourcePage": "https://www.jucophoto.com/Color/71_CUT_Greenhouse",
+        "note": "The Cut and JUCO editorial IDs remain separate; no record merge."
+      },
+      {
+        "id": "fashionotography-vogue-global-seoul-cho-giseok-v1343",
+        "action": "PROMOTE_ALTERNATE_FRAME_KEEP_OLD_AS_FALLBACK",
+        "oldUrl": "https://www.fashionotography.com/wp-content/uploads/2023/03/Seoul-by-Cho-GiSeok-for-Vogue-Global-March-2023-26.webp",
+        "newUrl": "https://www.fashionotography.com/wp-content/uploads/2023/03/Seoul-by-Cho-Giseok-for-Vogue-Global-March-2023-21.webp",
+        "sourcePage": "https://fashionotography.com/seoul-cho-giseok-vogue-global-march-2023/"
+      },
+      {
+        "id": "frame-atlas-v1330-r-ed-008",
+        "action": "PROMOTE_CAMPAIGN_PRESS_IMAGE_KEEP_OLD_IMAGES_AS_FALLBACKS",
+        "oldUrl": "https://rain-mag.com/uploads/optimized/ETRO-FLUX_SS26-ADV-CAMPAIGN_1-optimized-1772243816720.jpg",
+        "newUrl": "https://prcdn.freetls.fastly.net/release_image/2728/164/2728-164-6f57cd1b25c5d420da1a859bb23219b0-1920x1080.jpg?auto=webp&fit=bounds&format=jpeg&height=1260&width=2400",
+        "sourcePage": "https://prtimes.jp/main/html/rd/p/000000164.000002728.html",
+        "fallbacks": [
+          "https://rain-mag.com/uploads/webp/ETRO-FLUX_SS26-ADV-CAMPAIGN_1-1772243816720.webp",
+          "https://rain-mag.com/uploads/optimized/ETRO-FLUX_SS26-ADV-CAMPAIGN_1-optimized-1772243816720.jpg"
+        ]
+      }
+    ],
+    "retainedExistingImageReferences": [
+      "juco-cut-greenhouse-editorial",
+      "d-repubblica-no-trespassing-2026",
+      "vogue-mexico-bronx-community-college-2022",
+      "vivienne-westwood-fw2425-margate-caves",
+      "nadine-ijewere-senegal-fishing-boat-editorial",
+      "mirrou-summer25-windfarm-campaign",
+      "mango-likes-you-sculptural-concrete-terrace-v1344",
+      "elisabetta-franchi-fw26-red-tailoring-v1369"
+    ],
+    "reviewOnly": [
+      {
+        "id": "vogue-scandinavia-location-roundup-2024",
+        "status": "HOLD",
+        "reason": "The current watermarked image is retained. An unwatermarked candidate was not promoted because the exact image endpoint had not been verified."
+      }
+    ]
+  },
+  "shootCases": [
+    {
+      "id": "r03-kto-11",
+      "title": "NCT 127 — NEO SEOUL VIDEO / 2 Baddies",
+      "venue": "용인 롤링트라이브",
+      "existingPlaceImageAssetId": "ASSET-r03-kto-11",
+      "existingPlaceImageRole": "PLACE_REFERENCE_IMAGE",
+      "placeImageUrlChanged": false,
+      "videoThumbnailAssetId": "ASSET-R15-NCT127-NEOSEOUL-OFFICIAL-VIDEO-THUMB",
+      "videoThumbnailRole": "VIDEO_THUMBNAIL",
+      "officialVideo": "https://www.youtube.com/watch?v=qeAayjjFH0k",
+      "evidencePageLocator": "KTO guide p.30"
+    },
+    {
+      "id": "chrome-r01-kto-jayu-ro-nct127-regular",
+      "title": "NCT 127 — Regular Korean Version (Group Dance Scene)",
+      "venue": "자유로자동차극장",
+      "existingPlaceImageAssetId": "ASSET-CHROME-KTO-JAYURO-PLACE-001",
+      "existingPlaceImageRole": "PLACE_REFERENCE_IMAGE",
+      "oldPlaceImageUrl": "https://tong.visitkorea.or.kr/cms/resource/43/3023143_image2_1.jpg",
+      "newPlaceImageUrl": "https://cdn.imweb.me/upload/S20221206b8a9756470772/d598284340bb9.jpg",
+      "alternatePlaceImageUrl": "https://cdn.imweb.me/upload/S20221206b8a9756470772/a3d94e17ad395.jpg",
+      "sourcePage": "https://carmovie.co.kr/gallery/?bmode=view&idx=14109440",
+      "videoThumbnailAssetId": "ASSET-R15-NCT127-REGULAR-GROUP-DANCE-OFFICIAL-VIDEO-THUMB",
+      "videoThumbnailRole": "VIDEO_THUMBNAIL",
+      "officialVideo": "https://www.youtube.com/watch?v=Gif0E6jYakM"
+    }
+  ],
+  "expectedFilesChanged": [
+    "assets/editorial-reference-master.json",
+    "assets/editorial-reference-library.js",
+    "assets/actual-shoot-cases.js",
+    "assets/shoot-location-references.js",
+    "assets/shoot-location-references.json",
+    "sw.js",
+    "DEPLOYMENT_BUILD.json"
+  ],
+  "automatedValidation": {
+    "syntaxChecks": "PASS",
+    "nodeTests": {
+      "total": 12,
+      "passed": 12,
+      "failed": 0
+    },
+    "temporaryFixture": "PASS; source structures were exercised against disposable archived-schema data with only its build/cache metadata set to the expected target version. This is not the actual user v14.32 working copy."
+  },
+  "storageInventory": {
+    "accessibleRetainedAppArchivesChecked": [
+      "FRAME_ATLAS_R08_IMAGE_TRUST_WORK_COMPLETE_20261205.zip",
+      "FRAME_ATLAS_R13_REGRESSION_LOCKED_UI_CANDIDATE_20261206.zip",
+      "FRAME_ATLAS_R09_UX_IMAGE_C11_C13_C14_CANDIDATE_20261206.zip",
+      "FRAME_ATLAS_R10_INTRO_HOME_IMAGE_FIX_CANDIDATE_20261206.zip",
+      "FRAME_ATLAS_R12_HOME_IMAGE_STABILITY_CANDIDATE_20261206.zip",
+      "FRAME_ATLAS_IMAGE_RECOVERY_PATCH_20261203.zip",
+      "assets.zip"
+    ],
+    "editorialAndShootImageBinariesFound": 0,
+    "g6OriginalImageJsonExportsFound": 0,
+    "imagesDownloadedOrRehosted": false,
+    "localImageBinariesAdded": 0
+  },
+  "verificationLimits": {
+    "actualUserV1432CloneApplied": false,
+    "externalHttpStatusAndMimeVerifiedInTargetBrowser": false,
+    "appNaturalWidthVerified": false,
+    "windowsEdgeVerified": false,
+    "iphoneSafariVerified": false,
+    "reuseRightsGranted": false,
+    "githubCommitOrDeployment": false,
+    "userPersonalDataReadOrChanged": false
+  },
+  "important": "This package refreshes remote image URL and asset metadata references and adds two official video-thumbnail metadata assets. It does not restore local original image bytes. For local binary asset restoration, the user must export and provide the relevant G6 FRAME_ATLAS_IMAGE_ORIGINAL_<assetKey>.json files.",
+  "supersededBy": "v14.33-20261206-r15-editorial-shoot-asset-refresh"
+}
