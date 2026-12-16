@@ -3,25 +3,52 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>🎬 영화/드라마 DB</title>
-<meta http-equiv="refresh" content="0; url=movie_db_final.html">
-<meta property="og:type" content="website">
-<meta property="og:title" content="🎬 나의 영화/드라마 DB">
-<meta property="og:description" content="개인 영화 관람 기록 · 감정별 추천 · 인문학 노트">
+<title>필름 인문학 — 영화로 읽는 삶</title>
+<meta name="description" content="영화를 통해 삶과 인간을 탐구하는 인문학 콘텐츠">
+<meta name="theme-color" content="#0e0c0a">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="영화DB">
-<meta name="theme-color" content="#090f1e">
+<meta name="apple-mobile-web-app-title" content="필름 인문학">
 <link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="images/film-icon.png">
 <style>
-body{margin:0;background:#0d1117;color:#e2e8f0;font-family:system-ui,sans-serif;
-  display:flex;align-items:center;justify-content:center;min-height:100vh;flex-direction:column;gap:1rem}
-p{font-size:.85rem;color:rgba(255,255,255,.4)}
+html,body{margin:0;min-height:100%;background:#0e0c0a;color:#e8e0d0;font-family:system-ui,sans-serif}
+body{min-height:100vh;display:grid;place-items:center;text-align:center}
+main{padding:2rem}
+a{color:#d4aa6a}
+p{color:#b8aea0}
 </style>
 </head>
 <body>
-<div style="font-size:2.5rem">🎬</div>
-<p>잠시 후 자동으로 이동합니다…</p>
-<script>location.replace('movie_db_final.html');</script>
+<main>
+  <p>필름 인문학을 여는 중입니다.</p>
+  <a href="film_humanities_mobile_all.html">필름 인문학 열기</a>
+</main>
+<script>
+(async function openFilmHumanities() {
+  try {
+    if ('serviceWorker' in navigator) {
+      const rootScope = new URL('./', window.location.href).href;
+      const registrations = await navigator.serviceWorker.getRegistrations();
+      await Promise.all(
+        registrations
+          .filter(registration => registration.scope === rootScope)
+          .map(registration => registration.unregister())
+      );
+    }
+    if ('caches' in window) {
+      const cacheNames = await caches.keys();
+      await Promise.all(
+        cacheNames
+          .filter(name => name.startsWith('fa3-'))
+          .map(name => caches.delete(name))
+      );
+    }
+  } catch (error) {
+    console.warn('이전 앱 캐시 정리 중 일부 작업을 마치지 못했습니다.', error);
+  }
+  window.location.replace('./film_humanities_mobile_all.html');
+})();
+</script>
 </body>
 </html>
