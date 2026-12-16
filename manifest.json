@@ -1,17 +1,21 @@
 {
-  "name": "영화/드라마 DB",
-  "short_name": "영화DB",
-  "description": "개인 영화 관람 기록 · 감정별 추천 · 인문학 노트",
+  "name": "필름 인문학 — 영화로 읽는 삶",
+  "short_name": "필름 인문학",
+  "description": "영화를 통해 삶과 인간을 탐구하는 인문학 콘텐츠",
   "start_url": "index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#0d1117",
-  "theme_color": "#090f1e",
+  "background_color": "#0e0c0a",
+  "theme_color": "#0e0c0a",
   "lang": "ko",
   "icons": [
-    {"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},
-    {"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+    {
+      "src": "images/film-icon.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    }
   ],
-  "categories": ["entertainment","lifestyle"]
+  "categories": ["education", "entertainment"]
 }
