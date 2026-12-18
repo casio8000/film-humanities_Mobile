@@ -4,7 +4,6 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <title>🎬 영화/드라마 DB</title>
-<meta http-equiv="refresh" content="0; url=movie_db_final.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="🎬 나의 영화/드라마 DB">
 <meta property="og:description" content="개인 영화 관람 기록 · 감정별 추천 · 인문학 노트">
@@ -21,7 +20,30 @@ p{font-size:.85rem;color:rgba(255,255,255,.4)}
 </head>
 <body>
 <div style="font-size:2.5rem">🎬</div>
-<p>잠시 후 자동으로 이동합니다…</p>
-<script>location.replace('movie_db_final.html');</script>
+<p id="status">영화/드라마 DB를 준비하고 있습니다…</p>
+<script>
+(async function(){
+  'use strict';
+  var pageScope = new URL('./', location.href).href;
+  try {
+    // Remove only the Service Worker registered for this repository path.
+    // Other GitHub Pages projects on the same github.io origin are not touched.
+    if ('serviceWorker' in navigator && navigator.serviceWorker.getRegistrations) {
+      var registrations = await navigator.serviceWorker.getRegistrations();
+      await Promise.all(registrations
+        .filter(function(reg){ return reg.scope === pageScope; })
+        .map(function(reg){ return reg.unregister(); }));
+    }
+    // Delete only the cache created by the accidentally uploaded FRAME ATLAS v14.33 SW.
+    // localStorage, IndexedDB, Cache Storage for other apps, and all user records remain untouched.
+    if ('caches' in window) {
+      await caches.delete('fa3-v14-33-20261206-r15-editorial-shoot-asset-refresh');
+    }
+  } catch (error) {
+    console.warn('기존 FRAME ATLAS 서비스워커 정리 중 확인할 사항:', error);
+  }
+  location.replace(new URL('./movie_db_final.html', location.href).href);
+})();
+</script>
 </body>
 </html>
